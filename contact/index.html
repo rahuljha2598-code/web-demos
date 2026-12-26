@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Free Website Preview — Rahul.web</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #FAFAFA;
+      color: #111827;
+    }
+    .accent-bg { background-color: #2563EB; }
+    .accent-bg:hover { background-color: #1D4ED8; }
+  </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="bg-white border-b border-slate-200/80">
+    <div class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="https://rahuljha2598-code.github.io/web-demos/" class="flex items-center gap-2 font-bold tracking-tight text-lg text-slate-900">
+        <span class="w-8 h-8 rounded-lg bg-slate-900 text-white inline-flex items-center justify-center text-sm font-bold">R</span>
+        Rahul<span class="text-slate-400 font-medium">.web</span>
+      </a>
+      <a href="https://rahuljha2598-code.github.io/web-demos/" class="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">
+        ← Back to Portfolio &amp; Demos
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Inquiry Content -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-5 py-12 md:py-16">
+    <div class="grid lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-5 space-y-6">
+        <div>
+          <span class="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-800">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            Replies within 2–6 hours
+          </span>
+          <h1 class="mt-4 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 leading-tight">
+            Request your free website preview.
+          </h1>
+          <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+            Share your business name and idea. I’ll send a live custom homepage mockup within 24 hours—before you pay anything.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-white border border-slate-200 p-5 space-y-3">
+          <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Direct Email</div>
+          <a href="mailto:contact.rahulstudio@gmail.com" class="block text-sm font-bold text-slate-900 hover:text-blue-600 break-all">
+            contact.rahulstudio@gmail.com
+          </a>
+          <div class="flex flex-wrap gap-2">
+            <a href="mailto:contact.rahulstudio@gmail.com?subject=Website%20Inquiry" class="rounded-lg bg-slate-900 text-white px-3.5 py-2 text-xs font-semibold hover:bg-slate-800 transition-colors">
+              Email Directly
+            </a>
+            <button type="button" id="copyEmailBtn" class="rounded-lg border border-slate-300 px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition-colors">
+              Copy Email
+            </button>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-emerald-50 border border-emerald-200 p-5 space-y-3">
+          <div class="text-xs font-semibold uppercase tracking-wider text-emerald-700">WhatsApp</div>
+          <div class="text-sm font-bold text-slate-900">+91 83460 25886</div>
+          <a href="https://wa.me/message/AJARGWX7W5MYJ1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg bg-[#25D366] hover:bg-[#1FB85A] text-slate-950 px-4 py-2 text-xs font-bold transition-colors">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.31-1.95 1.39-.5.07-1.12.1-1.81-.11-.42-.13-.95-.31-1.64-.61-2.88-1.24-4.76-4.14-4.9-4.33-.14-.19-1.17-1.56-1.17-2.97 0-1.41.74-2.1 1-2.39.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.97.88 2.12.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.45.12.62-.07.17-.19.72-.84.91-1.12.19-.29.38-.24.64-.14.26.1 1.67.79 1.96.93.29.14.48.21.55.33.07.12.07.69-.17 1.37z"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <form id="contactForm" class="lg:col-span-7 rounded-2xl bg-white border border-slate-200 shadow-sm p-6 sm:p-8 space-y-5">
+        <h2 class="text-xl font-bold text-slate-900">Project Inquiry Form</h2>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label for="name" class="block text-xs font-semibold text-slate-700 mb-1">Full Name</label>
+            <input id="name" type="text" required placeholder="Alex Rivera" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/30 focus:border-blue-600">
+          </div>
+          <div>
+            <label for="email" class="block text-xs font-semibold text-slate-700 mb-1">Email Address</label>
+            <input id="email" type="email" required placeholder="alex@business.com" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/30 focus:border-blue-600">
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label for="business" class="block text-xs font-semibold text-slate-700 mb-1">Business Name</label>
+            <input id="business" type="text" required placeholder="Oak Street Café" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/30 focus:border-blue-600">
+          </div>
+          <div>
+            <label for="pkg" class="block text-xs font-semibold text-slate-700 mb-1">Package</label>
+            <select id="pkg" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/30">
+              <option>Free Homepage Preview</option>
+              <option>One-Page Launch ($30+)</option>
+              <option>Interactive Booking / Order Site ($65+)</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label for="details" class="block text-xs font-semibold text-slate-700 mb-1">Project Details</label>
+          <textarea id="details" rows="4" required placeholder="Tell me what kind of website you need, your city/country, and any preferred colors or features..." class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/30 focus:border-blue-600"></textarea>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <button type="submit" class="w-full accent-bg text-white rounded-lg py-3 text-sm font-semibold transition-colors">
+            Send via Email
+          </button>
+          <button type="button" id="whatsappBtn" class="w-full rounded-lg bg-[#25D366] hover:bg-[#1FB85A] text-slate-950 py-3 text-sm font-bold transition-colors">
+            Send via WhatsApp
+          </button>
+        </div>
+        <p class="text-xs text-slate-500 text-center">Starting at $30 (approx. ₹2,800) · Delivered in 48 hours</p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white py-6 text-center text-xs text-slate-500">
+    © 2026 Rahul.web · <a href="mailto:contact.rahulstudio@gmail.com" class="hover:text-slate-900 underline decoration-slate-300">contact.rahulstudio@gmail.com</a> · <a href="https://wa.me/message/AJARGWX7W5MYJ1" target="_blank" rel="noopener noreferrer" class="hover:text-slate-900 underline decoration-slate-300">WhatsApp</a>
+  </footer>
+
+  <div id="toast" class="hidden fixed bottom-6 right-6 z-50 rounded-xl bg-slate-900 text-white px-5 py-3 shadow-xl text-sm font-medium"></div>
+
+  <script>
+    const BUSINESS_EMAIL = 'contact.rahulstudio@gmail.com';
+    const WHATSAPP_NUMBER = '918346025886';
+    let toastTimer = null;
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 4000);
+    }
+
+    function getFormData() {
+      return {
+        name: document.getElementById('name').value.trim(),
+        email: document.getElementById('email').value.trim(),
+        business: document.getElementById('business').value.trim(),
+        pkg: document.getElementById('pkg').value,
+        details: document.getElementById('details').value.trim()
+      };
+    }
+
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const d = getFormData();
+      const subject = encodeURIComponent(`Website Inquiry — ${d.business || d.name} (${d.pkg})`);
+      const body = encodeURIComponent(`Hi Rahul,\n\nName: ${d.name}\nEmail: ${d.email}\nBusiness: ${d.business}\nPackage: ${d.pkg}\n\nDetails:\n${d.details}`);
+      window.location.href = `mailto:${BUSINESS_EMAIL}?subject=${subject}&body=${body}`;
+      showToast(`Opening email draft to ${BUSINESS_EMAIL}...`);
+    });
+
+    document.getElementById('whatsappBtn').addEventListener('click', () => {
+      const d = getFormData();
+      const text = encodeURIComponent(`Hi Rahul, I'd like a website!\nName: ${d.name}\nBusiness: ${d.business}\nPackage: ${d.pkg}\nEmail: ${d.email}\nDetails: ${d.details}`);
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, '_blank', 'noopener,noreferrer');
+      showToast('Opening WhatsApp chat...');
+    });
+
+    document.getElementById('copyEmailBtn').addEventListener('click', () => {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(BUSINESS_EMAIL).then(() => showToast(`Copied ${BUSINESS_EMAIL}`)).catch(() => showToast(BUSINESS_EMAIL));
+      } else {
+        showToast(BUSINESS_EMAIL);
+      }
+    });
+  </script>
+</body>
+</html>
